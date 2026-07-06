@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Today's Project Submission Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-icon">📁</div>
+
+            <div>
+                <h2>Project Portal</h2>
+                <span>Today's Submission</span>
+            </div>
+
+        </div>
+
+        <div class="nav-right">
+
+            <span class="status">
+                ● Online
+            </span>
+
+        </div>
+
+    </header>
+
+    <!-- Main Container -->
+
+    <div class="main-container">
+
+        <!-- Left Side -->
+
+        <div class="left-panel">
+
+            <h1>
+                Today's Project / Practice Submission
+            </h1>
+
+            <p>
+
+                Please upload the screenshot of the project or practice
+                that you completed today.
+
+            </p>
+
+            <div class="info-card">
+
+                <h3>Submission Guidelines</h3>
+
+                <ul>
+
+                    <li>✔ Upload today's completed project.</li>
+
+                    <li>✔ Upload a clear screenshot.</li>
+
+                    <li>✔ PNG / JPG / JPEG only.</li>
+
+                    <li>✔ Maximum size 5 MB.</li>
+
+                    <li>✔ Verify all details before submitting.</li>
+
+                </ul>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h4>Submission Progress</h4>
+
+                <div class="progress">
+
+                    <div class="progress-bar"></div>
+
+                </div>
+
+                <span id="progressText">
+                    Waiting for submission...
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right-panel">
+
+            <div class="form-card">
+
+                <h2>Submit Your Work</h2>
+
+                <form id="projectForm">
+
+                    <!-- Full Name -->
+
+                    <div class="input-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="input-group">
+
+                        <label>Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter email address"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Phone -->
+
+                    <div class="input-group">
+
+                        <label>Mobile Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            maxlength="10"
+                            placeholder="Enter mobile number"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Project Title -->
+
+                    <div class="input-group">
+
+                        <label>Project / Practice Title</label>
+
+                        <input
+                            type="text"
+                            id="project"
+                            placeholder="Example : HTML Portfolio Website"
+                            required
+                        >
+                        <!-- Today's Date -->
+
+                    <div class="input-group">
+
+                        <label>Submission Date</label>
+
+                        <input
+                            type="date"
+                            id="todayDate"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Screenshot Upload -->
+
+                    <div class="input-group">
+
+                        <label>Upload Project Screenshot</label>
+
+                        <div class="upload-box" id="uploadBox">
+
+                            <input
+                                type="file"
+                                id="imageInput"
+                                accept=".png,.jpg,.jpeg"
+                                hidden
+                            >
+
+                            <div class="upload-content">
+
+                                <div class="upload-icon">📸</div>
+
+                                <h3>Drag & Drop Screenshot</h3>
+
+                                <p>or click below to choose a file</p>
+
+                                <button
+                                    type="button"
+                                    id="chooseBtn"
+                                    class="choose-btn">
+
+                                    Choose Screenshot
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Image Preview -->
+
+                    <div class="preview-section">
+
+                        <img
+                            id="previewImage"
+                            src=""
+                            alt="Preview Image"
+                        >
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="button-group">
+
+                        <button
+                            type="submit"
+                            class="submitBtn">
+
+                            Submit Project
+
+                        </button>
+
+                        <button
+                            type="reset"
+                            class="resetBtn">
+
+                            Reset
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Success Popup -->
+
+    <div id="popup">
+
+        <div class="popup-box">
+
+            <div class="popup-icon">
+                ✅
+            </div>
+
+            <h2>Submission Successful!</h2>
+
+            <p>
+
+                Your today's project / practice screenshot has been
+                submitted successfully.
+
+            </p>
+
+            <button id="closePopup">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
